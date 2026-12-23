@@ -4,23 +4,18 @@ import type { ReactNode } from "react";
 export default function Section({
   id,
   label,
-  className,
   children,
-  after,
 }: {
   id: string;
   label: string;
-  className?: string;
   children: ReactNode;
-  after?: ReactNode;
 }) {
   return (
-    <section id={id} className={className}>
+    <section id={id}>
       <div className="sec">
         <h2>{label}</h2>
         <div>{children}</div>
       </div>
-      {after}
     </section>
   );
 }

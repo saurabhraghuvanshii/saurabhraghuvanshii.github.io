@@ -4,7 +4,6 @@ import CopyButton from "./CopyButton";
 export default function Contact() {
   return (
     <>
-      <h3 className="big">Have something worth building?</h3>
       <div className="mail">
         <code id="email">{email}</code>
         <CopyButton text={email} targetId="email" />

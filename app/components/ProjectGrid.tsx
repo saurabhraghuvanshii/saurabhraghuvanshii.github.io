@@ -1,4 +1,5 @@
 import { earlier, projects } from "@/data/projects";
+import Preview from "./Preview";
 import Tags from "./Tags";
 
 export default function ProjectGrid() {
@@ -6,16 +7,30 @@ export default function ProjectGrid() {
     <>
       <div className="projs">
         {projects.map((p) => (
-          <article key={p.name} className="proj">
-            <h3>
-              {p.name}{" "}
-              <a href={p.github} target="_blank" rel="noopener">
-                GitHub ↗
+          <article key={p.name} className={p.wide ? "proj wide" : "proj"}>
+            {p.preview && (
+              <a className="term shot" href={p.website ?? p.github} target="_blank" rel="noopener">
+                <Preview preview={p.preview} />
               </a>
-            </h3>
-            <p>{p.summary}</p>
-            <p className="mute">{p.detail}</p>
-            <Tags tags={p.tags} className="stack" />
+            )}
+            <div className="body">
+              <h3>
+                {p.name}{" "}
+                <span className="links">
+                  {p.website && (
+                    <a href={p.website} target="_blank" rel="noopener">
+                      Website ↗
+                    </a>
+                  )}
+                  <a href={p.github} target="_blank" rel="noopener">
+                    GitHub ↗
+                  </a>
+                </span>
+              </h3>
+              <p>{p.summary}</p>
+              <p className="mute">{p.detail}</p>
+              <Tags tags={p.tags} className="stack" />
+            </div>
           </article>
         ))}
       </div>

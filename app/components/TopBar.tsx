@@ -1,28 +1,32 @@
-import ThemeToggle from "./ThemeToggle";
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import ThemePicker from "./ThemePicker";
 
 const links = [
-  ["#work", "Work"],
-  ["#projects", "Projects"],
-  ["#oss", "Open source"],
-  ["#stack", "Stack"],
-  ["#contact", "Contact"],
+  ["/experience/", "Experience"],
+  ["/projects/", "Projects"],
+  ["/stack/", "Stack"],
+  ["/contact/", "Contact"],
 ];
 
 export default function TopBar() {
+  const path = usePathname().replace(/\/?$/, "/");
   return (
     <header className="bar">
       <div className="wrap">
-        <a className="logo" href="#top">
+        <Link className="logo" href="/">
           saurabh.
-        </a>
-        <nav className="nav mono" aria-label="Sections">
+        </Link>
+        <nav className="nav mono" aria-label="Pages">
           {links.map(([href, label]) => (
-            <a key={href} href={href}>
+            <Link key={href} href={href} aria-current={path === href ? "page" : undefined}>
               {label}
-            </a>
+            </Link>
           ))}
-          <ThemeToggle />
         </nav>
+        <ThemePicker />
       </div>
     </header>
   );

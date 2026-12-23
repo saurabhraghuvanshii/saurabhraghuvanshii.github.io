@@ -10,6 +10,20 @@ export default function Hero() {
         open source contributions. I can spend a whole day listening to songs and not remember a single lyric. I like
         observing people and the psychology behind them. I learn everything by myself.
       </p>
+      <figure className="verse">
+        <blockquote>
+          Arjuna had Krishna to answer his doubts. I have to go and find my answers myself.
+        </blockquote>
+        <figcaption>
+          <span lang="sa">उद्धरेदात्मनात्मानं</span>
+          <span className="mono">
+            Lift yourself by yourself. <cite>Gita 6.5</cite>{" "}
+            <a href="/posters/kurukshetra-ink.png" target="_blank" rel="noopener">
+              Poster ↗
+            </a>
+          </span>
+        </figcaption>
+      </figure>
     </div>
   );
 }

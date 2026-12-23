@@ -8,7 +8,7 @@ export type Job = {
   tags?: string[];
 };
 
-export const work: Job[] = [
+export const experience: Job[] = [
   {
     when: "Mar – May 2026 · Remote",
     title: "Meshery, CNCF",
@@ -41,7 +41,7 @@ export const work: Job[] = [
     title: "Open Source Contributor",
     role: "Layer5, Meshery, Jenkins, stdlib-js, Cal.com, KubeStellar, JSON Schema",
     bullets: [
-      "Merged **220+ pull requests** across 15+ organizations, including 3 CNCF projects (Meshery, KubeStellar, Lima), working asynchronously with distributed maintainers through code review and release cycles.",
+      "Merged **225+ pull requests** across 18 organizations, including 3 CNCF projects (Meshery, KubeStellar, Lima), working asynchronously with distributed maintainers through code review and release cycles.",
       "Contributed **29 pull requests to stdlib-js**: C implementations of statistical distribution functions and wider test coverage for BLAS routines.",
       "Shipped features and fixes across React architecture, CI/CD pipelines, deployment automation, GitHub Packages and automated testing.",
     ],

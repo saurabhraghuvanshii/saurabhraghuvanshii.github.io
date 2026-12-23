@@ -1,4 +1,4 @@
-import type { Job as JobData } from "@/data/work";
+import type { Job as JobData } from "@/data/experience";
 import Rich from "./Rich";
 import Tags from "./Tags";
 

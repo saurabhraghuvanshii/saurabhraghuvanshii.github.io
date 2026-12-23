@@ -7,7 +7,7 @@ export const stack: [label: string, value: string][] = [
 ];
 
 export const stats: [value: string, label: string][] = [
-  ["220+", "pull requests merged across 15+ organizations"],
+  ["225+", "pull requests merged across 18 organizations"],
   ["138", "PRs authored and 350+ reviewed in one LFX term"],
   ["250+", "LeetCode problems solved"],
 ];
